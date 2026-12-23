@@ -80,7 +80,7 @@ pycodestyle
 pyflakes
 
 # lint / test / typecheck
-black==24.4.2
+black==26.10.1
 coverage
 mypy
 pytest
