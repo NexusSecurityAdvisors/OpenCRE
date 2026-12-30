@@ -16,7 +16,7 @@
   "author": "Craig Knott",
   "license": "ISC",
   "devDependencies": {
-    "@babel/core": "^7.14.0",
+    "@babel/core": "^7.29.6",
     "@babel/preset-env": "^7.14.0",
     "@babel/preset-react": "^7.12.7",
     "@babel/preset-typescript": "^7.13.0",
